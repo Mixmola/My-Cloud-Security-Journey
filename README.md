@@ -34,14 +34,35 @@ Become a cloud security proffesional.
 
 ## Hands-on Projects
 
-### AWS S3 Security Lab
+### 1. AWS S3 Security Lab
 
 A beginner-friendly, hands-on project focused on securing Amazon S3, configuring IAM least-privilege access, and testing permissions using the IAM Policy Simulator.
 
 **Technologies:** Amazon S3, AWS IAM, IAM Policy Simulator.
 
 [View Project](https://github.com/Mixmola/aws-s3-security-lab)
+
+### 2. AWS IAM Access Control Lab
+
+Practised managing IAM access and permissions using test users and controlled access policies.
+
+**Technologies:** AWS IAM, IAM Policies, IAM Access Management
+
 [View Project](https://github.com/Mixmola/aws-iam-access-control-lab)
+
+### 3. AWS IAM Security Audit
+
+Audited deliberately misconfigured IAM users and policies, identified excessive permissions, and documented security findings.
+
+**Technologies:** AWS IAM, IAM Access Advisor, IAM Policy Simulator, IAM JSON Policies
+
 [View Project](https://github.com/Mixmola/aws-iam-security-audit)
+
+### 4. AWS VPC Security Group Audit
+
+Identified risky security group rules, assessed potential exposure, applied least-privilege remediation, and verified the changes.
+
+**Technologies:** Amazon VPC, AWS Security Groups, CIDR, AWS Management Console
+
 [View Project](https://github.com/Mixmola/aws-vpc-security-group-audit)
 
