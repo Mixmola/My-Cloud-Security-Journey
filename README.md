@@ -41,3 +41,7 @@ A beginner-friendly, hands-on project focused on securing Amazon S3, configuring
 **Technologies:** Amazon S3, AWS IAM, IAM Policy Simulator.
 
 [View Project](https://github.com/Mixmola/aws-s3-security-lab)
+[View Project](https://github.com/Mixmola/aws-iam-access-control-lab)
+[View Project](https://github.com/Mixmola/aws-iam-security-audit)
+[View Project](https://github.com/Mixmola/aws-vpc-security-group-audit)
+
