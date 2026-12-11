@@ -12,18 +12,23 @@ Cybersecurity foundations
 - Hashing and password cracking fundamentals
 - Linux fundamentals
   
-Cloud computing
-- Completed AWS Cloud Practitioner Essentials (approximately a 13 hours course).
-- Introduction to AWS Global Infrastructure.
-- AWS core services and cloud concepts.
-- AWS shared responsibility model.
-- Cloud security fundamentals.
+### AWS Cloud Security Learning Journey
 
-## What I'm Learning Next?
-- AWS Security Fundamentals (Skill Builder)
-- Introduction to AWS IAM (Skill Builder)
-- AWS Solutions Architect Associate
-- AWS Security Specialty (long-term goal)
+I have been building my knowledge of Amazon Web Services (AWS) through hands-on learning and structured training on AWS Skill Builder.
+
+I have completed AWS Cloud Practitioner Essentials, AWS Technical Essentials, and AWS Security Fundamentals, alongside learning about AWS Networking, Identity and Access Management (IAM), and core cloud security services.
+
+My learning has covered services and tools such as Amazon GuardDuty, AWS Inspector, AWS Security Hub, AWS Shield, AWS WAF, Amazon CloudWatch, AWS CloudTrail, and AWS Config.
+
+I am also developing practical skills through hands-on AWS projects focused on identity and access management, data protection, network security, monitoring, and EC2 instance hardening.
+
+My goal is to continue strengthening my cloud security skills and build the practical experience needed to pursue a career in AWS Cloud Security.
+
+What I'm Learning Next
+- Deepening my knowledge of AWS Security Fundamentals.
+- Building stronger practical skills in AWS Identity and Access Management (IAM).
+- Preparing for the AWS Certified Solutions Architect – Associate certification.
+- Working towards the AWS Certified Security – Specialty certification as a long-term goal.
 
 ## My learning philosophy
 I believe in learning by doing. My focus is on understanding the fundamentals, practising in hands-on environments, documenting my findings and continuously improving my technical skills.
@@ -66,3 +71,12 @@ Identified risky security group rules, assessed potential exposure, applied leas
 
 [View Project](https://github.com/Mixmola/aws-vpc-security-group-audit)
 
+### 5. AWS VPC Network Security Lab
+
+A hands-on AWS cloud networking and security project focused on building and securing a custom Virtual Private Cloud (VPC). I configured public and private subnets, route tables, network access controls, and an EC2 web server. I also reviewed security group rules and applied network security measures to control access and reduce unnecessary exposure.
+
+**Technologies:** Amazon VPC, Amazon EC2, Security Groups, Network ACLs (NACLs), Route Tables, Apache Web Server.
+
+**Key Skills:** VPC configuration, subnet design, network access control, security group configuration, EC2 security, and web server hardening.
+
+[View Project](https://github.com/Mixmola/aws-vpc-network-security-lab)
