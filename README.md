@@ -90,3 +90,23 @@ A hands-on AWS cloud security project focused on protecting S3 data through encr
 **Key Skills:** Data protection, encryption, access control, secure storage, and cloud security configuration.
 
 [ViewProject](https://github.com/Mixmola/aws-s3-data-protection)
+
+### 7. AWS CloudTrail Security Monitoring
+
+A hands-on AWS cloud security project focused on monitoring account activity and reviewing AWS API events using CloudTrail to improve visibility, support security auditing, and help identify potentially suspicious activity.
+
+Technologies: AWS CloudTrail, AWS IAM, AWS Management Console.
+
+Key Skills: Activity monitoring, security auditing, event analysis, and cloud security monitoring.
+
+[ViewProject](https://github.com/Mixmola/aws-cloudtrail-security-monitoring)
+
+
+### 8. AWS Security Group Change Alerts
+A hands-on AWS cloud security project focused on detecting changes to security group inbound rules and receiving email notifications using automated AWS monitoring services.
+
+Technologies: Amazon EC2, AWS CloudTrail, Amazon EventBridge, Amazon SNS.
+
+Key Skills: Security monitoring, event detection, automated alerting, network security, and threat awareness.
+
+[ViewProject](https://github.com/Mixmola/aws-security-group-change-alerts)
