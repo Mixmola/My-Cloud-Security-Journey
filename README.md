@@ -80,3 +80,13 @@ A hands-on AWS cloud networking and security project focused on building and sec
 **Key Skills:** VPC configuration, subnet design, network access control, security group configuration, EC2 security, and web server hardening.
 
 [View Project](https://github.com/Mixmola/aws-vpc-network-security-lab)
+
+### 6. AWS S3 Data Protection
+
+A hands-on AWS cloud security project focused on protecting S3 data through encryption, versioning, secure access policies, and HTTPS-only communication.
+
+**Technologies:** Amazon S3, AWS IAM, Bucket Policies, SSE-S3, Presigned URLs.
+
+**Key Skills:** Data protection, encryption, access control, secure storage, and cloud security configuration.
+
+[ViewProject](https://github.com/Mixmola/aws-s3-data-protection)
